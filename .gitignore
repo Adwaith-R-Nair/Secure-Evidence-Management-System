@@ -1,0 +1,9 @@
+# IDE
+/.idea/
+
+# Local reference docs
+*.pdf
+
+# Foundry dependencies are installed locally and not committed
+/backend/lib/
+/development_plan.txt

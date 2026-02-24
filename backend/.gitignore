@@ -1,0 +1,14 @@
+# Build artifacts
+cache/
+out/
+
+# Deployment artifacts
+broadcast/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local dependency installs (kept out of VCS)
+lib/
