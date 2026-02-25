@@ -7,3 +7,4 @@
 # Foundry dependencies are installed locally and not committed
 /backend/lib/
 /development_plan.txt
+/docs
